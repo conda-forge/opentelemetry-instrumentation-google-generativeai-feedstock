@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-google-generativeai
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_google_generativeai-${{ version }}.tar.gz
-  sha256: 7fd01f8b70ae98df504b4e5f1a77c6fbeb37a7a7e035ecf9cfb6f962d65178bf
+  sha256: a97528cf7808f3494b7547ed3d4dc77a4f4a09b5f01a68a00740eea41ef92730
 
 build:
   number: 0
